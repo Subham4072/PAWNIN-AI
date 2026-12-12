@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 56" width="100%" role="img" aria-label="Animated Pawnin AI introduction">
+  <defs>
+    <linearGradient id="pillBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.6"/>
+    </linearGradient>
+
+    <!-- Sequential clip reveals for 4 rotating phrases over a 16s cycle -->
+    <clipPath id="clip1">
+      <rect x="46" y="0" width="0" height="56">
+        <animate attributeName="width" values="0;780;780;0;0" keyTimes="0;0.11;0.22;0.25;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip2">
+      <rect x="46" y="0" width="0" height="56">
+        <animate attributeName="width" values="0;0;780;780;0;0" keyTimes="0;0.25;0.36;0.47;0.50;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip3">
+      <rect x="46" y="0" width="0" height="56">
+        <animate attributeName="width" values="0;0;780;780;0;0" keyTimes="0;0.50;0.61;0.72;0.75;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+    <clipPath id="clip4">
+      <rect x="46" y="0" width="0" height="56">
+        <animate attributeName="width" values="0;0;780;780;0" keyTimes="0;0.75;0.86;0.97;1" dur="16s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="54" rx="12" fill="#0B1120" stroke="url(#pillBorder)" stroke-width="1.2"/>
+
+  <!-- Prompt Chevron -->
+  <text x="20" y="34" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700" fill="#00D9FF">&gt;_</text>
+
+  <!-- Line 1 -->
+  <g clip-path="url(#clip1)">
+    <text x="52" y="34" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500" fill="#E2E8F0">
+      Powered by Groq Llama 3.1 8B Instant &amp; FastAPI Backend
+    </text>
+  </g>
+
+  <!-- Line 2 -->
+  <g clip-path="url(#clip2)">
+    <text x="52" y="34" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500" fill="#E2E8F0">
+      Interactive Voice Input (STT) &amp; Spoken Responses (TTS)
+    </text>
+  </g>
+
+  <!-- Line 3 -->
+  <g clip-path="url(#clip3)">
+    <text x="52" y="34" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500" fill="#E2E8F0">
+      Deep-Space Glassmorphism UI • Light/Dark Mode • Live Typewriter
+    </text>
+  </g>
+
+  <!-- Line 4 -->
+  <g clip-path="url(#clip4)">
+    <text x="52" y="34" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="500" fill="#E2E8F0">
+      Multi-Turn Conversational Memory &amp; Session Chat Sidebar
+    </text>
+  </g>
+
+  <!-- Blinking cursor -->
+  <rect x="844" y="17" width="3" height="22" rx="1.5" fill="#00D9FF">
+    <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/>
+  </rect>
+</svg>
+

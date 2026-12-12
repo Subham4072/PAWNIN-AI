@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 460" width="100%" role="img" aria-label="Pawnin AI Interactive Chat Interface Concept Illustration">
+  <defs>
+    <linearGradient id="frameBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070C17"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="userBubble" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D9FF"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <clipPath id="aiTypingClip">
+      <rect x="92" y="218" width="0" height="72">
+        <animate attributeName="width" values="0;520;520;0" keyTimes="0;0.35;0.9;1" dur="8s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect x="0" y="0" width="1000" height="460" rx="16" fill="url(#frameBg)" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Header Bar (Header.tsx) -->
+  <rect x="0" y="0" width="1000" height="54" rx="16" fill="#0B1120"/>
+  <rect x="0" y="36" width="1000" height="18" fill="#0B1120"/>
+  <line x1="0" y1="54" x2="1000" y2="54" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Window Controls / Hamburger -->
+  <line x1="26" y1="21" x2="44" y2="21" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="27" x2="44" y2="27" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+  <line x1="26" y1="33" x2="44" y2="33" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Centered Brand -->
+  <text x="500" y="33" text-anchor="middle" font-family="'Segoe UI', -apple-system, system-ui, sans-serif" font-size="18" font-weight="800" letter-spacing="1.5">
+    <tspan fill="#00D9FF">PAWN</tspan><tspan fill="#F8FAFC">IN</tspan>
+  </text>
+
+  <!-- Settings indicator -->
+  <circle cx="964" cy="27" r="9" fill="none" stroke="#94A3B8" stroke-width="1.6"/>
+  <circle cx="964" cy="27" r="3" fill="#00D9FF"/>
+
+  <!-- Subtle Sidebar Preview (Sidebar.tsx) -->
+  <rect x="0" y="54" width="220" height="406" fill="#080E1C"/>
+  <line x1="220" y1="54" x2="220" y2="460" stroke="#1E293B" stroke-width="1"/>
+  <rect x="16" y="74" width="188" height="36" rx="8" fill="#00D9FF" fill-opacity="0.12" stroke="#00D9FF" stroke-opacity="0.4"/>
+  <text x="110" y="97" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="600" fill="#00D9FF">+ New Chat</text>
+
+  <rect x="16" y="128" width="188" height="46" rx="8" fill="#1E293B" fill-opacity="0.55"/>
+  <text x="28" y="148" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#00D9FF">What is your name?</text>
+  <text x="28" y="164" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#64748B">Session History • Active</text>
+
+  <rect x="16" y="184" width="188" height="46" rx="8" fill="transparent"/>
+  <text x="28" y="204" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#CBD5E1">Help me write code</text>
+  <text x="28" y="220" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" fill="#64748B">Earlier today</text>
+
+  <text x="110" y="438" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#64748B">Powered by PAWNIN AI</text>
+
+  <!-- Main Chat Area -->
+  <!-- Decorative Earth Glow bottom right -->
+  <circle cx="910" cy="400" r="110" fill="#1D4ED8" fill-opacity="0.16"/>
+  <circle cx="910" cy="400" r="76" fill="#004875" fill-opacity="0.35" stroke="#00D9FF" stroke-opacity="0.2"/>
+
+  <!-- User Message Bubble (Right) -->
+  <g transform="translate(260, 84)">
+    <rect x="370" y="0" width="290" height="46" rx="14" fill="url(#userBubble)"/>
+    <text x="390" y="28" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600" fill="#060A13">
+      Who created you and what powers you?
+    </text>
+    <circle cx="684" cy="23" r="15" fill="#00D9FF"/>
+    <text x="684" y="27" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="700" fill="#060A13">U</text>
+  </g>
+
+  <!-- AI Response Bubble (Left, animated typing reveal) -->
+  <g transform="translate(248, 160)">
+    <circle cx="24" cy="24" r="16" fill="#1E3A8A" stroke="#3B82F6" stroke-width="1.2"/>
+    <text x="24" y="28" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#93C5FD">AI</text>
+
+    <rect x="52" y="0" width="548" height="122" rx="14" fill="#111827" fill-opacity="0.9" stroke="#1E293B"/>
+
+    <!-- Animated typing dots (visible briefly at start of cycle) -->
+    <g transform="translate(74, 24)">
+      <animate attributeName="opacity" values="1;0;0;1" keyTimes="0;0.08;0.92;1" dur="8s" repeatCount="indefinite"/>
+      <circle cx="0" cy="0" r="3.5" fill="#00D9FF"/>
+      <circle cx="12" cy="0" r="3.5" fill="#00D9FF"/>
+      <circle cx="24" cy="0" r="3.5" fill="#00D9FF"/>
+    </g>
+
+    <!-- Animated reply text -->
+    <g transform="translate(-20, -196)" clip-path="url(#aiTypingClip)">
+      <text x="92" y="226" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#E2E8F0">
+        My name is Pawnin! I was created by Subham.
+      </text>
+      <text x="92" y="249" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">
+        I run on a FastAPI backend connected to Groq's Llama 3.1 8B Instant
+      </text>
+      <text x="92" y="272" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" fill="#94A3B8">
+        model with in-memory conversation context and browser voice I/O.
+      </text>
+    </g>
+
+    <!-- Action pills: Copy + Speak -->
+    <rect x="52" y="130" width="64" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="84" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#94A3B8">Copy</text>
+
+    <rect x="124" y="130" width="70" height="22" rx="6" fill="#0F172A" stroke="#1E293B"/>
+    <text x="159" y="145" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#00D9FF">Speak</text>
+  </g>
+
+  <!-- Bottom Input Bar (ChatInput.tsx) -->
+  <g transform="translate(248, 372)">
+    <rect x="0" y="0" width="716" height="54" rx="12" fill="#0F172A" stroke="#00D9FF" stroke-opacity="0.45" stroke-width="1.2"/>
+    <circle cx="28" cy="27" r="13" fill="#1E293B"/>
+    <text x="28" y="32" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="17" fill="#94A3B8">+</text>
+
+    <text x="56" y="32" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" fill="#64748B">
+      Ask PAWNIN anything...
+    </text>
+
+    <!-- Mic Pulse -->
+    <circle cx="634" cy="27" r="14" fill="#10B981" fill-opacity="0.16">
+      <animate attributeName="r" values="13;17;13" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="634" y="31" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" fill="#34D399">MIC</text>
+
+    <!-- Send Button -->
+    <rect x="662" y="11" width="40" height="32" rx="8" fill="#00D9FF"/>
+    <path d="M 675 27 L 689 27 M 684 22 L 689 27 L 684 32" fill="none" stroke="#060A13" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Label pill -->
+  <rect x="248" y="434" width="280" height="18" rx="4" fill="transparent"/>
+  <text x="606" y="446" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" fill="#64748B">
+    Conceptual UI Preview — Press Enter to send, Shift+Enter for new line
+  </text>
+</svg>
+
